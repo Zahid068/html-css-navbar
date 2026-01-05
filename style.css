@@ -1,0 +1,82 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    width: 100%;
+    background-color: blueviolet;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+.nav,
+ul {
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+}
+
+.nav li {
+    list-style: none;
+}
+
+.nav a {
+    text-decoration: none;
+}
+
+.logo,
+a {
+
+    color: white;
+}
+
+footer {
+    width: 100%;
+    background-color: blueviolet;
+    position: fixed;
+    bottom: 0;
+    text-align: center;
+    padding: 10px 0px;
+}
+
+.bg {
+    background-image: url(Scholarly\ Logo\ with\ Lightbulb\ and\ Book.png);
+    background-size: 100vw;
+    background-repeat: no-repeat;
+    
+    margin: 0;
+    min-width: 100%;
+    min-height: 100vw;
+    
+}
+.bg h1{
+    
+    background-color:darkgoldenrod;
+    color: black;
+    text-align: center;
+    text-transform: capitalize;
+}
+.bg h3{
+    background-color: gold;
+    color: black;
+    font-style: italic ;
+   margin-top: 80px;
+    text-align: center;
+}
+a:hover{
+    background-color: gold;
+    color: black;
+    border: 2px solid black;
+    border-radius: 8px;
+}
+.active{
+background-color: goldenrod;
+color: black;
+border: 2px solid black;
+border-radius: 8px;
+
+}
